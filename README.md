@@ -2,7 +2,7 @@
 
 **Jiawanning Li**
 
-**Demo video:** [Watch the video](demo.mp4)
+**Demo video:** [Watch the video](demo%20video.mp4)
 
 ## Short note
 
@@ -56,7 +56,7 @@ This button does not work on the online page, because it needs the local server.
 | `server.js` | Local server for the "Ask the model" button |
 | `data` | The words and numbers (JSON) |
 | `assets` | My drawings (sprite sheets) |
-| `demo.mp4` | Demo video |
+| `demo video.mp4` | Demo video |
 | `p0Pictorial.pdf` | Pictorial |
 
 ## Required software
